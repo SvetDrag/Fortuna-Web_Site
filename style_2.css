@@ -1,0 +1,449 @@
+/* --- ГЛОБАЛНИ ПРОМЕНЛИВИ --- */
+:root {
+    --main-color: #086375;
+    /* Тъмно синьо-зелено */
+    --accent-color: #8DDE69;
+    /* Светло зелено */
+    --text-dark: #333;
+    --bg-light: #f5f7f6;
+    --white: #ffffff;
+}
+
+/* --- ОСНОВНИ НАСТРОЙКИ --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* --- ХЕДЪР --- */
+header {
+    background-color: var(--main-color);
+    color: var(--white);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 9999;
+    /* Важно за менюто */
+}
+
+header .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+header nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+header nav a {
+    font-weight: 500;
+    font-size: 1rem;
+    color: var(--white);
+}
+
+header nav a:hover {
+    color: var(--accent-color);
+}
+
+/* --- ДРОП ДАУН МЕНЮ --- */
+.nav ul li.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--main-color);
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    top: 100%;
+    left: 0;
+    border-radius: 0 0 5px 5px;
+    padding: 0;
+}
+
+.dropdown-content li {
+    width: 100%;
+    margin: 0;
+}
+
+.dropdown-content li a {
+    padding: 12px 16px;
+    display: block;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav ul li.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content li a:hover {
+    background-color: var(--accent-color);
+    color: var(--text-dark);
+}
+
+
+/* --- HERO СЕКЦИЯ --- */
+#hero {
+    position: relative;
+    text-align: center;
+    padding: 6rem 1rem;
+    /* Сложи си твоята снимка тук */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/banner_background1.jpg') center/cover no-repeat;
+    color: var(--white);
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+}
+
+#hero h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+#hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    max-width: 610px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    background-color: var(--accent-color);
+    color: var(--text-dark);
+    padding: 0.8rem 2rem;
+    border-radius: 5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn:hover {
+    background-color: #76c654;
+    color: white;
+}
+
+
+/* --- СЕКЦИИ (УСЛУГИ И ПРОДУКТИ) --- */
+
+#products, #services {
+    padding-bottom: 0px;
+}
+
+section {
+    padding: 4rem 0;
+    /* padding-bottom: 0px; */
+}
+
+h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    color: var(--main-color);
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+    margin: 10px auto 0;
+}
+
+.container-grid {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-list,
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* КАРТИ ЗА УСЛУГИ И ПРОДУКТИ */
+.service-card,
+.product-item {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.service-card:hover,
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3,
+.product-item h3 {
+    margin-bottom: 1rem;
+    color: #444;
+    min-height: 2rem;
+}
+
+/* Контейнер за снимките, за да са равни */
+.img-wrapper {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.service-card:hover img,
+.product-item:hover img {
+    transform: scale(1.05);
+    /* Лек зуум ефект */
+}
+
+.btn-secondary {
+    margin-top: auto;
+    /* Бута бутона най-долу */
+    padding: 0.5rem 1.5rem;
+    border: 2px solid var(--main-color);
+    color: var(--main-color);
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-secondary:hover {
+    background-color: var(--main-color);
+    color: var(--white);
+}
+
+
+/* --- КОНТАКТ --- */
+#contact {
+    background: var(--main-color);
+    color: white;
+}
+
+#contact h2 {
+    color: white;
+    margin-bottom: 0;
+}
+
+#contact h2::after {
+    background: white;
+}
+
+.container-narrow {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+#contact-form button {
+    background: var(--accent-color);
+    color: var(--text-dark);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 1.1rem;
+    width: 100%;
+}
+
+#contact-form button:hover {
+    background: #76c654;
+    color: white;
+}
+
+
+/* --- ФУТЪР --- */
+footer {
+    background-color: #064d5d;
+    /* Малко по-тъмно от хедъра */
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+}
+
+/* --- МОБИЛНА ВЕРСИЯ --- */
+@media (max-width: 768px) {
+    #hero h1 {
+        font-size: 2.5rem;
+    }
+
+    header nav ul {
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .container-grid {
+        width: 95%;
+    }
+}
+
+/* --- HERO CONTACTS (Акцент Контакти) --- */
+.hero-contacts {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+    /* За да падат един под друг на телефон */
+}
+
+.contact-pill {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: rgba(255, 255, 255, 0.95);
+    /* Почти плътно бяло */
+    color: var(--main-color);
+    /* Твоят синьо-зелен цвят */
+    padding: 12px 25px;
+    border-radius: 50px;
+    /* Заоблени като хапче */
+    font-size: 1.4rem;
+    /* Голям текст */
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    /* Сянка за дълбочина */
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    /* Еластична анимация */
+    border: 2px solid transparent;
+}
+
+/* Стил на иконките */
+.contact-pill svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 2.5px;
+}
+
+/* Ефект при посочване (Hover) */
+.contact-pill:hover {
+    transform: translateY(-5px) scale(1.05);
+    /* Леко повдигане и уголемяване */
+    background-color: var(--accent-color);
+    /* Става светло зелено */
+    color: #fff;
+    /* Текстът става бял */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border-color: #fff;
+}
+
+/* Мобилна версия за контактите */
+@media (max-width: 768px) {
+    .hero-contacts {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .contact-pill {
+        width: 90%;
+        /* Широки бутони на телефон */
+        justify-content: center;
+        font-size: 1.2rem;
+    }
+}
+
+
+/* --- КОНТАКТИ НАД ФОРМАТА (Специфичен стил) --- */
+.bottom-contacts {
+    margin-bottom: 30px;
+    /* Разстояние до полетата за писане */
+
+}
+
+/* Променяме цвета само на долните бутони, за да се виждат на бял фон */
+.bottom-contacts .contact-pill {
+    background-color: #f5f7f6;
+    /* Светло сиво (като фона на сайта) */
+    border: 1px solid #e0e0e0;
+    /* Тънка рамка */
+    box-shadow: none;
+    /* Махаме силната сянка за по-чист вид */
+}
+
+/* При посочване стават цветни като горните */
+.bottom-contacts .contact-pill:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transform: translateY(-3px);
+}

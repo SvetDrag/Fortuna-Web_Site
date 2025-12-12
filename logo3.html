@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<body style="margin: 0; background-color: #e6e6e6; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px;">
+
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" style="box-shadow: 0 10px 30px rgba(0,0,0,0.1); background-color: #ffffff; border-radius: 8px;">
+  
+  <defs>
+    <g id="reg-mark">
+      <circle cx="0" cy="0" r="8" fill="none" stroke="#2b2b2b" stroke-width="0.5"/>
+      <line x1="-12" y1="0" x2="12" y2="0" stroke="#2b2b2b" stroke-width="0.5"/>
+      <line x1="0" y1="-12" x2="0" y2="12" stroke="#2b2b2b" stroke-width="0.5"/>
+    </g>
+    <g id="crop-corner">
+      <line x1="-20" y1="0" x2="0" y2="0" stroke="#2b2b2b" stroke-width="0.5"/>
+      <line x1="0" y1="-20" x2="0" y2="0" stroke="#2b2b2b" stroke-width="0.5"/>
+    </g>
+  </defs>
+
+  <g opacity="0.03">
+    <circle cx="100" cy="100" r="300" fill="#00aeef" />
+    <circle cx="700" cy="500" r="250" fill="#ec008c" />
+  </g>
+
+  <use href="#crop-corner" x="50" y="50" />
+  <use href="#crop-corner" x="750" y="50" transform="rotate(90 750 50)" />
+  <use href="#crop-corner" x="750" y="550" transform="rotate(180 750 550)" />
+  <use href="#crop-corner" x="50" y="550" transform="rotate(270 50 550)" />
+  
+  <use href="#reg-mark" x="400" y="30" />
+  <use href="#reg-mark" x="400" y="570" />
+  <use href="#reg-mark" x="30" y="300" />
+  <use href="#reg-mark" x="770" y="300" />
+
+  <g transform="translate(250, 530)">
+    <rect x="0" y="0" width="30" height="10" fill="#00aeef" /> <rect x="30" y="0" width="30" height="10" fill="#ec008c" /> <rect x="60" y="0" width="30" height="10" fill="#fff200" /> <rect x="90" y="0" width="30" height="10" fill="#2b2b2b" /> <rect x="120" y="0" width="30" height="10" fill="#00aeef" opacity="0.5" /> <rect x="150" y="0" width="30" height="10" fill="#ec008c" opacity="0.5" /> <rect x="180" y="0" width="30" height="10" fill="#fff200" opacity="0.5" /> <rect x="210" y="0" width="30" height="10" fill="#2b2b2b" opacity="0.5" /> <rect x="240" y="0" width="60" height="10" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" /> </g>
+
+
+  <g transform="translate(400, 260)">
+    
+    <g transform="translate(0, -40)">
+      <circle cx="-50" cy="0" r="75" fill="#00aeef" opacity="0.8" style="mix-blend-mode: multiply;" />
+      
+      <circle cx="50" cy="0" r="75" fill="#ec008c" opacity="0.8" style="mix-blend-mode: multiply;" />
+      
+      <circle cx="95" cy="55" r="18" fill="#fff200" stroke="#ffffff" stroke-width="4"/>
+
+      <rect x="-12" y="-100" width="24" height="200" rx="3" fill="#2b2b2b" />
+      <g fill="#777">
+          <rect x="-6" y="-80" width="12" height="2" />
+          <rect x="-6" y="-55" width="12" height="2" />
+          <rect x="-6" y="-30" width="12" height="2" />
+          <rect x="-6" y="30" width="12" height="2" />
+          <rect x="-6" y="55" width="12" height="2" />
+          <rect x="-6" y="80" width="12" height="2" />
+      </g>
+    </g>
+
+    <g transform="translate(0, 130)" text-anchor="middle">
+      <text font-family="Helvetica, Arial, sans-serif" font-weight="900" font-size="72" fill="#2b2b2b" letter-spacing="6">
+        FORTUNA
+      </text>
+      
+      <text y="45" font-family="Helvetica, Arial, sans-serif" font-weight="400" font-size="18" fill="#666" letter-spacing="10" style="text-transform: uppercase;">
+        PRECISION PRINT STUDIO
+      </text>
+    </g>
+
+  </g>
+</svg>
+</body>
+</html>

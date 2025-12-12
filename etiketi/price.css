@@ -1,0 +1,121 @@
+/* --- ГЛОБАЛНИ ПРОМЕНЛИВИ --- */
+:root {
+  --main-color: #086375;   /* Тъмно синьо-зелено (за хедъра) */
+  --accent-color: #8DDE69; /* Светло зелено (за hover ефект) */
+  --text-dark: #333;       /* Тъмен текст */
+  --bg-light: #f5f7f6;     /* Светъл фон за редуващите се редове */
+  --orange-highlight: #ffe0b2; /* Оранжевото за колона "Размер" */
+}
+
+/* --- ОСНОВНА ТАБЛИЦА --- */
+#priceTable {
+  width: 100%;
+  border-collapse: collapse; /* Слепени граници */
+  margin: 30px 0;
+  font-size: 16px;
+  font-family: 'Raleway', sans-serif; /* Или шрифта, който ползваш в сайта */
+  background-color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Лека сянка за дълбочина */
+  border-radius: 8px; /* Заоблени ъгли на цялата таблица */
+  overflow: hidden;   /* За да не излизат ъглите извън заоблянето */
+}
+
+/* --- ЗАГЛАВНА ЧАСТ (HEADER) --- */
+#priceTable thead th {
+  background-color: var(--main-color);
+  color: white;
+  padding: 14px 10px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border: 2px solid rgba(60, 57, 57, 0.745); /* Тънки полупрозрачни граници */
+  vertical-align: middle;
+}
+
+/* --- КЛЕТКИ (BODY) --- */
+#priceTable td {
+  padding: 12px 15px;
+  border: 2px solid rgba(60, 57, 57, 0.745);
+  text-align: center;
+  color: var(--text-dark);
+}
+
+/* --- СПЕЦИАЛНА КОЛОНА "РАЗМЕР" (Първата) --- */
+/* Това работи с класа, който добавихме в JS */
+#priceTable td.size-cell {
+  background-color: var(--accent-color);
+  font-weight: 800;
+  font-size: 1.1em;
+  color: #444;
+  vertical-align: middle; /* Центрира текста вертикално */
+  border: 2px solid rgba(60, 57, 57, 0.745); /* Малко по-отчетлива граница вдясно */
+}
+
+/* --- РЕДУВАНЕ НА ЦВЕТОВЕ (ZEBRA STRIPES) --- */
+/* Всеки четен ред става леко сив за по-лесно четене */
+#priceTable tbody tr:nth-of-type(even) {
+  background-color: var(--bg-light);
+}
+
+/* --- HOVER ЕФЕКТ (При посочване с мишката) --- */
+#priceTable tbody tr:hover {
+  /* Използваме твоето светло зелено, но много прозрачно */
+  background-color: rgba(84, 105, 75, 0.473); 
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Контейнер за бутоните */
+.price-controls {
+    display: flex;
+    justify-content: flex-end; /* Избутва ги вдясно */
+    gap: 20px;
+    margin-bottom: 15px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.toggle-group {
+    display: flex;
+    align-items: center;
+    background: #f0f0f0;
+    border-radius: 20px;
+    padding: 4px;
+    border: 1px solid #ddd;
+}
+
+.toggle-group span {
+    margin: 0 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+}
+
+/* Самите бутони */
+.toggle-group button {
+    background: transparent;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+    transition: all 0.3s ease;
+}
+
+/* Активен бутон */
+.toggle-group button.active {
+    background-color: var(--main-color); /* Използва основния ти цвят */
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.toggle-group button:hover:not(.active) {
+    background-color: #ddd;
+}
+
+/* За мобилни устройства */
+@media (max-width: 600px) {
+    .price-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+}

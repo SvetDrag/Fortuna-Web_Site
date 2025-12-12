@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Печатно студио – Визитки</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Печатно студио</h1>
+        <p>Визитки, флаери, книги и др.</p>
+    </header>
+
+    <main>
+        <section class="product">
+            <h2>Визитки</h2>
+            <p>Професионален печат на визитки с високо качество.</p>
+
+            <label for="quantity">Избери брой:</label>
+            <select id="quantity" onchange="updatePrice()">
+                <option value="50">50 бр.</option>
+                <option value="100">100 бр.</option>
+                <option value="200">200 бр.</option>
+            </select>
+
+            <p class="price">Цена: <span id="price">20</span> лв.</p>
+        </section>
+
+        <section class="contact">
+            <h2>Изпрати запитване</h2>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Вашето име" required />
+                <input type="email" name="email" placeholder="Имейл" required />
+                <textarea name="message" placeholder="Вашето съобщение" rows="4"></textarea>
+                <button type="submit">Изпрати</button>
+            </form>
+            <p id="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Печатно студио</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

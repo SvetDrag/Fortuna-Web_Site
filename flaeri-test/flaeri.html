@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Печат на Флаери и Листовки | Фортуна - Дулово</title>
+    <meta name="description"
+        content="Качествен печат на флаери и листовки в Дулово. Ниски цени, бърза изработка, разнообразни хартии. Поръчайте онлайн от Печатно студио Фортуна.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href='https://fonts.googleapis.com/css?family=Raleway:wght@400;500;600;700&display=swap' rel='stylesheet'>
+
+    <link rel="stylesheet" href="./style_vizitki.css">
+    <link rel="stylesheet" href="price.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">Фортуна - Дулово</a>
+            <nav class="nav">
+                <ul>
+                    <!-- <li><a href="products.html">Печат</a></li> -->
+                    <li class="dropdown">
+                        <a href="products.html" class="dropbtn">Печат ▾</a>
+                        <ul class="dropdown-content">
+                             <li><a href="../vizitki-test/vizitki.html">Визитки</a></li>
+                            <li><a href="../flaeri-test/flaeri.html">Флаери</a></li>
+                            <li><a href="../menu/menu.html">Менюта</a></li>
+                            <li><a href="../vizitki-test copy/diplyani.html">Дипляни</a></li>
+                            <li><a href="../etiketi/etiketi.html">Етикети</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="about.html">За нас</a></li>
+                    <li><a href="contact.html">Контакт</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- <section class="heading">
+        <div class="container">
+            <h1>Печатно студио</h1>
+            <p>Визитки, флаери, книги и още много</p>
+        </div>
+    </section> -->
+
+    <main class="container">
+
+        <div class="productAll">
+            <div class="product-info">
+                <h1>Печат на Флаери</h1>
+                <h4 class="subtitle">Професионална реклама за твоя бизнес в Дулово и региона</h4>
+                <div class="description-text">
+                    <p>Флаерите са един от най-ефективните и достъпни начини за реклама. Предлагаме пълноцветен печат с
+                        високо качество, който гарантира, че вашето послание ще бъде забелязано.</p>
+                    <p>Подходящи за промоции, събития, менюта и раздаване на ръка. Изберете между различни видове хартия
+                        (гланц или мат) и формати според вашите нужди.</p>
+                    <ul>
+                        <li>✅ Едностранен или двустранен печат</li>
+                        <li>✅ Висококачествена хартия</li>
+                        <li>✅ Краткосрочна изработка</li>
+                    </ul>
+                </div>
+            </div>
+
+            <img src="./images/flyer 1.jpg" alt="Рекламни флаери печат Дулово">
+        </div>
+
+
+        <div class="price-controls">
+            <div class="toggle-group">
+                <span>Валута:</span>
+                <button id="btn-eur" class="active">EUR (€)</button>
+                <button id="btn-bgn">BGN (лв.)</button>
+            </div>
+
+            <div class="toggle-group">
+                <span>Данък:</span>
+                <button id="btn-no-vat" class="active">Без ДДС</button>
+                <button id="btn-vat">С ДДС</button>
+            </div>
+        </div>
+
+        <table id="priceTable">
+            <thead>
+                <tr>
+                    <th rowspan="2" style="width: 15%;">Размер</th>
+                    <th rowspan="2" style="width: 15%;">Количество</th>
+                    <th colspan="2">Едностранен (4+0)</th>
+                    <th colspan="2">Двустранен (4+4)</th>
+                </tr>
+                <tr>
+                    <th>ед. цена</th>
+                    <th>общо</th>
+                    <th>ед. цена</th>
+                    <th>общо</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="7">Зареждане на цени...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <section class="contact">
+            <h2>Изпрати запитване</h2>
+            <form id="contact-form">
+                <label>Име</label>
+                <input type="text" name="name" placeholder="Вашето име" required>
+
+                <label>Имейл</label>
+                <input type="email" name="email" placeholder="Имейл адрес" required>
+
+                <label>Съобщение</label>
+                <textarea name="message" placeholder="Детайли за поръчката (размер, брой, хартия...)"
+                    rows="5"></textarea>
+
+                <button type="submit">Изпрати</button>
+            </form>
+            <p id="status"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            © 2025 Печатно студио "Фортуна - Дулово"
+        </div>
+    </footer>
+
+    <script src="new.js"></script>
+
+    <script>
+        document.getElementById("contact-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const status = document.getElementById("status");
+            status.textContent = "✅ Запитването е изпратено успешно!";
+            status.style.color = "green";
+            this.reset();
+        });
+    </script>
+
+</body>
+
+</html>
