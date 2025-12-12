@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<body style="margin: 0; background-color: #f4f4f4; display: flex; justify-content: center; align-items: center; min-height: 100vh;">
+
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" style="background-color: white; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border-radius: 10px;">
+
+  <defs>
+    <style>
+      .ink-mix { mix-blend-mode: multiply; }
+    </style>
+  </defs>
+
+  <g stroke="#ccc" stroke-width="1">
+      <line x1="50" y1="300" x2="750" y2="300" stroke-dasharray="5,5" />
+      <line x1="400" y1="50" x2="400" y2="550" stroke-dasharray="5,5" />
+      
+      <path d="M50 80 V 50 H 80" stroke="#000" fill="none"/>
+      <path d="M750 80 V 50 H 720" stroke="#000" fill="none"/>
+      <path d="M50 520 V 550 H 80" stroke="#000" fill="none"/>
+      <path d="M750 520 V 550 H 720" stroke="#000" fill="none"/>
+  </g>
+
+  <g transform="translate(400, 280)">
+
+    <g>
+        <rect x="-15" y="-100" width="30" height="200" rx="2" fill="#2b2b2b" />
+        
+        <g fill="#fff" opacity="0.5">
+            <rect x="-8" y="-80" width="16" height="2" />
+            <rect x="-8" y="-50" width="16" height="2" />
+            <rect x="-8" y="-20" width="16" height="2" />
+            <rect x="-8" y="10" width="16" height="2" />
+            <rect x="-8" y="40" width="16" height="2" />
+            <rect x="-8" y="70" width="16" height="2" />
+        </g>
+    </g>
+
+    <g class="ink-mix">
+        <path d="M-15 -60 Q-90 -70 -110 -10 Q-110 60 -15 80 Z" fill="#00aeef" opacity="0.8" />
+        
+        <path d="M15 -60 Q90 -70 110 -10 Q110 60 15 80 Z" fill="#ec008c" opacity="0.8" />
+    </g>
+
+    <g transform="translate(0, 5)">
+        <path d="M-25 -15 L0 5 L25 -15" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+        <rect x="-25" y="-15" width="50" height="35" fill="none" stroke="white" stroke-width="3" rx="3"/>
+    </g>
+
+    <g transform="translate(0, -110)">
+        <line x1="0" y1="0" x2="0" y2="-25" stroke="#fff200" stroke-width="6" stroke-linecap="round" />
+        
+        <line x1="-20" y1="5" x2="-35" y2="-15" stroke="#ec008c" stroke-width="5" stroke-linecap="round" />
+        <line x1="20" y="5" x2="35" y2="-15" stroke="#ec008c" stroke-width="5" stroke-linecap="round" />
+        
+        <line x1="-40" y1="20" x2="-60" y2="5" stroke="#00aeef" stroke-width="4" stroke-linecap="round" />
+        <line x1="40" y1="20" x2="60" y2="5" stroke="#00aeef" stroke-width="4" stroke-linecap="round" />
+    </g>
+    
+  </g>
+
+  <g transform="translate(400, 440)" text-anchor="middle">
+      <text font-family="Helvetica, Arial, sans-serif" font-weight="900" font-size="60" fill="#2b2b2b" letter-spacing="5">FORTUNA</text>
+      <text y="35" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#666" letter-spacing="8" style="text-transform: uppercase;">Print & Design Studio</text>
+  </g>
+  
+  <g transform="translate(200, 500)">
+      <circle cx="0" cy="0" r="10" fill="#00aeef" />
+      <circle cx="30" cy="0" r="10" fill="#ec008c" />
+      <circle cx="60" cy="0" r="10" fill="#fff200" />
+      <circle cx="90" cy="0" r="10" fill="#2b2b2b" />
+      <line x1="120" y1="0" x2="400" y2="0" stroke="#ccc" stroke-width="2" />
+  </g>
+
+</svg>
+
+</body>
+</html>
